@@ -22,6 +22,9 @@ Programo há cerca de 1 ano. Fiquei um tempo parado, mas voltei firme em 2026 e 
 ### [Portfólio Web](https://muriloreis93.github.io)
 Meu site pessoal, feito com HTML, CSS e JavaScript, com animações, tema escuro e layout responsivo. Código-fonte em [muriloreis93.github.io](https://github.com/MuriloReis93/muriloreis93.github.io).
 
+### [ListaDeTarefas](https://github.com/MuriloReis93/ListaDeTarefas)
+Lista de tarefas com interface gráfica (C# WinForms). Permite marcar tarefas como concluídas e salva tudo automaticamente em arquivo, então a lista continua lá ao reabrir o programa.
+
 ### [JogoAdivinhacaoGUI](https://github.com/MuriloReis93/JogoAdivinhacaoGUI)
 Jogo de adivinhação de números com interface gráfica (C# WinForms), com níveis de dificuldade, sistema de dicas e pontuação.
 
