@@ -10,7 +10,7 @@ Programo há cerca de 1 ano. Fiquei um tempo parado, mas voltei firme em 2026 e 
 
 ## 🛠️ Tecnologias
 
-![My Skills](https://skillicons.dev/icons?i=csharp,python,mysql,html,css,js)
+![My Skills](https://skillicons.dev/icons?i=cs,python,mysql,html,css,js)
 
 - **C#** — minha primeira linguagem, usada em aplicações de console e desktop (WinForms)
 - **Python** — usado para lógica, automações e análise de dados
