@@ -1,16 +1,35 @@
-## Hi there 👋
+# Olá, eu sou o Murilo 👋
 
-<!--
-**MuriloReis93/MuriloReis93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Engenharia de Software, em busca da minha primeira oportunidade de estágio.
 
-Here are some ideas to get you started:
+### 🌐 Portfólio online: **[muriloreis93.github.io](https://muriloreis93.github.io)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Sobre mim
+
+Programo há cerca de 1 ano. Fiquei um tempo parado, mas voltei firme em 2026 e estou construindo minha base em lógica de programação, estruturas de dados e boas práticas de desenvolvimento. Gosto de escrever código na mão para entender de verdade o que está acontecendo, em vez de depender de ferramentas visuais.
+
+## 🛠️ Tecnologias
+
+![My Skills](https://skillicons.dev/icons?i=csharp,python,mysql,html,css,js)
+
+- **C#** — minha primeira linguagem, usada em aplicações de console e desktop (WinForms)
+- **Python** — usado para lógica, automações e análise de dados
+- **SQL** — banco de dados
+- **HTML, CSS e JavaScript** — usados no meu site de portfólio
+
+## 📂 Projetos
+
+### [Portfólio Web](https://muriloreis93.github.io)
+Meu site pessoal, feito com HTML, CSS e JavaScript, com animações, tema escuro e layout responsivo. Código-fonte em [muriloreis93.github.io](https://github.com/MuriloReis93/muriloreis93.github.io).
+
+### [JogoAdivinhacaoGUI](https://github.com/MuriloReis93/JogoAdivinhacaoGUI)
+Jogo de adivinhação de números com interface gráfica (C# WinForms), com níveis de dificuldade, sistema de dicas e pontuação.
+
+### [QuizApp](https://github.com/MuriloReis93/QuizApp)
+Quiz de conhecimentos gerais com interface gráfica (C# WinForms), com perguntas de múltipla escolha, feedback em tempo real e resultado final em porcentagem.
+
+## 📫 Contato
+
+- Site: [muriloreis93.github.io](https://muriloreis93.github.io)
+- E-mail: murilortso2@gmail.com
+- LinkedIn: [linkedin.com/in/murilo-reis-0464a4302](https://www.linkedin.com/in/murilo-reis-0464a4302)
