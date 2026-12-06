@@ -6,21 +6,34 @@ Estudante de Engenharia de Software, em busca da minha primeira oportunidade de 
 
 ## 🎯 Sobre mim
 
-Programo há cerca de 1 ano. Fiquei um tempo parado, mas voltei firme em 2026 e estou construindo minha base em lógica de programação, estruturas de dados e boas práticas de desenvolvimento. Gosto de escrever código na mão para entender de verdade o que está acontecendo, em vez de depender de ferramentas visuais.
+Programo há cerca de 1 ano. Fiquei um tempo parado, mas voltei firme em 2026 e estou construindo minha base em lógica de programação, estruturas de dados e boas práticas de desenvolvimento. Hoje estou focado em desenvolvimento **full stack** com React, Node.js e PostgreSQL.
 
 ## 🛠️ Tecnologias
 
-![My Skills](https://skillicons.dev/icons?i=cs,python,mysql,html,css,js)
+![My Skills](https://skillicons.dev/icons?i=ts,react,nodejs,express,postgres,js,html,css,cs,python,git)
 
-- **C#** — minha primeira linguagem, usada em aplicações de console e desktop (WinForms)
-- **Python** — usado para lógica, automações e análise de dados
-- **SQL** — banco de dados
-- **HTML, CSS e JavaScript** — usados no meu site de portfólio
+- **TypeScript, React e Node.js:** front-end e API do meu projeto full stack
+- **PostgreSQL / SQL:** modelagem de banco, consultas e relatórios
+- **C#:** minha primeira linguagem, usada em aplicações desktop (WinForms)
+- **Python:** lógica, automações e análise de dados
 
-## 📂 Projetos
+## 🚀 Projeto em destaque
 
-### [Portfólio Web](https://muriloreis93.github.io)
-Meu site pessoal, feito com HTML, CSS e JavaScript, com animações, tema escuro e layout responsivo. Código-fonte em [muriloreis93.github.io](https://github.com/MuriloReis93/muriloreis93.github.io).
+### [💰 Grana: controle financeiro pessoal](https://github.com/MuriloReis93/grana)
+Aplicação **full stack** para controlar entradas e saídas, separar gastos por categoria e acompanhar metas mensais com gráficos.
+
+📖 **[Como eu fiz](https://muriloreis93.github.io/projetos/grana.html)** (por que fiz, decisões técnicas e o que aprendi) · 📁 **[Código](https://github.com/MuriloReis93/grana)**
+
+- **Front-end:** React + TypeScript, rotas protegidas, dashboard com gráficos (Recharts) e layout responsivo
+- **Back-end:** API REST em Node.js + Express, autenticação com JWT e bcrypt, validação com Zod
+- **Banco:** PostgreSQL, com relatórios calculados direto no SQL e valores guardados em centavos para evitar erro de arredondamento
+- **Qualidade:** testes com Vitest e CI no GitHub Actions
+
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `JWT`
+
+<details>
+<summary><b>📂 Projetos anteriores</b> (início dos estudos, em C#)</summary>
+<br>
 
 ### [ListaDeTarefas](https://github.com/MuriloReis93/ListaDeTarefas)
 Lista de tarefas com interface gráfica (C# WinForms). Permite marcar tarefas como concluídas e salva tudo automaticamente em arquivo, então a lista continua lá ao reabrir o programa.
@@ -30,6 +43,8 @@ Jogo de adivinhação de números com interface gráfica (C# WinForms), com nív
 
 ### [QuizApp](https://github.com/MuriloReis93/QuizApp)
 Quiz de conhecimentos gerais com interface gráfica (C# WinForms), com perguntas de múltipla escolha, feedback em tempo real e resultado final em porcentagem.
+
+</details>
 
 ## 📫 Contato
 
